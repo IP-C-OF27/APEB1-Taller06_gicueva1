@@ -24,7 +24,7 @@ public class Ejercicio01_AdivinaNumero {
             realizados++;
             adivUsuario = tcl.nextInt();
             if (adivUsuario == valor){
-                System.out.println("Adivinaste");
+                System.out.println("Adivinaste en " + realizados + "intentos!");
                 break;
             }
             else{
