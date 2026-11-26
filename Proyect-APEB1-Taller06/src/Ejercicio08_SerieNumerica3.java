@@ -1,0 +1,15 @@
+/**
+ * Ejercicio 0x: "Serie numérica 3: Generar e imprimir la siguiente serie y su 
+ * sumatoria: sumatoria = -(1/1)+(1/2)-(1/3)+(1/4)-(1/5)+(1/6)-(1/7)+(1/8)-(1/9)+(1/10)"
+ * @author Gabriel Cueva
+ * @version 1.0
+ */
+public class Ejercicio08_SerieNumerica3 {
+    public static void main(String[] args) {
+        
+    }
+}
+/***
+ * EVIDENCIA DEL RUN:
+ * Pegue aquí la evidencia de la ejecución del .java
+ */

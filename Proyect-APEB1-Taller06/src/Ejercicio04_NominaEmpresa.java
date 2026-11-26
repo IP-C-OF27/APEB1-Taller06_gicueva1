@@ -10,6 +10,18 @@ import java.util.Scanner;
 public class Ejercicio04_NominaEmpresa {
     public static void main(String[] args) {
         Scanner tcl = new Scanner(System.in);
+        String nombreEmp;
+        int diasTrab;
+        double costoDia, costoTotal;
+        for (int cont = 1; cont <= 5; cont++) {
+            System.out.print("Ingrese el nombre del empleado " + cont + ": ");
+            nombreEmp = tcl.nextLine();
+            System.out.print("Ingrese la cantidad de dias trabajados: ");
+            diasTrab = tcl.nextInt();
+            System.out.print("Ingrese el costo por dia: ");
+            costoDia = tcl.nextInt();
+            
+        }
     }
 }
 /***
