@@ -45,19 +45,22 @@ public class Ejercicio01_AdivinaNumero {
 /***
  * EVIDENCIA DEL RUN:
 run:
-Pienso en un numero del 1 al 20, adivinalo: 10
-Fallaste
-El numero es menor
-Te quedan 4 intentos
-Prueba de nuevo: 5
+Ingrese cuantos intentos quiere: 5
+Pienso en un numero del 1 al 20, adivinalo: 5
 Fallaste
 El numero es mayor
-Te quedan 3 intentos
-Prueba de nuevo: 6
+Te quedan 4 intentos: 5
 Fallaste
 El numero es mayor
-Te quedan 2 intentos
-Prueba de nuevo: 7
-Adivinaste
-BUILD SUCCESSFUL (total time: 11 seconds)
+Te quedan 3 intentos: 5
+Fallaste
+El numero es mayor
+Te quedan 2 intentos: 5
+Fallaste
+El numero es mayor
+Te quedan 1 intentos: 5
+Fallaste
+El numero es mayor
+Te quedan 0 intentos: GAME OVER
+BUILD SUCCESSFUL (total time: 5 seconds)
  */
