@@ -13,13 +13,13 @@ public class Ejercicio01_AdivinaNumero {
     public static void main(String[] args) {
         Scanner tcl = new Scanner(System.in);
         Random ale = new Random();
-        int n = 21;
-        int valor = ale.nextInt(n);
+        int maximo = 21;
+        int valor = ale.nextInt(maximo);
         int adivUsuario;
         System.out.print("Ingrese cuantos intentos quiere: ");
         int intentos = tcl.nextInt();
         int realizados = 0;
-        System.out.print("Pienso en un numero del 1 al " + (n-1) + ", adivinalo: ");
+        System.out.print("Pienso en un numero del 1 al " + (maximo--) + ", adivinalo: ");
         while (realizados < intentos){
             realizados++;
             adivUsuario = tcl.nextInt();
