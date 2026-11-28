@@ -9,18 +9,20 @@ public class Ejercicio08_SerieNumerica3 {
         double resultado = 0;
         for (double divisor = 1; divisor <= 10; divisor++) {
             if (divisor%2 == 1){
-                System.out.print("-(1/"+divisor+")");
+                System.out.printf("-(1/%.0f)", divisor);
                 resultado-=(1/divisor);
             }
             else{
-                System.out.print("+(1/"+divisor+")");
+                System.out.printf("+(1/%.0f)", divisor);
                 resultado+=(1/divisor);
             }
         }
-        System.out.printf(" = %f.4\n" + resultado);
+        System.out.printf(" = %f\n", resultado);
     }
 }
 /***
  * EVIDENCIA DEL RUN:
- * Pegue aquí la evidencia de la ejecución del .java
+ run:
+-(1/1)+(1/2)-(1/3)+(1/4)-(1/5)+(1/6)-(1/7)+(1/8)-(1/9)+(1/10) = -0,645635
+BUILD SUCCESSFUL (total time: 0 seconds)
  */
